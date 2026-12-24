@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chat — Bonus: Stop Generating</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>AI Chat <span class="pill">Bonus</span></h1>
+        <button id="new-session-btn" class="btn btn-primary" type="button">+ New Chat</button>
+      </div>
+      <div id="session-list" class="session-list"></div>
+      <div class="sidebar-footer">
+        <label for="api-key-input" class="small-label">API Key (stored locally)</label>
+        <input id="api-key-input" type="password" placeholder="e.g. dev-alice-key" autocomplete="off" />
+        <button id="save-key-btn" class="btn btn-secondary" type="button">Save Key</button>
+      </div>
+    </aside>
+
+    <main class="chat-main">
+      <header class="chat-header">
+        <h2 id="active-session-title">Stop Generating Demo</h2>
+        <span id="status-badge" class="status-badge">Idle</span>
+      </header>
+
+      <div id="alert-banner" class="alert-banner hidden" role="alert"></div>
+
+      <section id="message-area" class="message-area">
+        <div class="welcome-state">
+          <h3>Bonus Challenge: Stop Generating</h3>
+          <p>Enter your API key in the sidebar, send a message, and click <strong>Stop generating</strong> while the response is streaming.</p>
+        </div>
+      </section>
+
+      <form id="chat-form" class="composer">
+        <textarea
+          id="message-input"
+          rows="1"
+          placeholder="Ask anything to start streaming..."
+          required
+        ></textarea>
+        <button id="send-btn" class="btn btn-primary" type="submit">Send</button>
+        <button id="stop-btn" class="btn btn-stop hidden" type="button">■ Stop generating</button>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

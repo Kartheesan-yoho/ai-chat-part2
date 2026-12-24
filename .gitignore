@@ -1,0 +1,19 @@
+# Secrets & local environment
+.env
+*.env
+!.env.example
+
+# SQLite databases
+*.db
+*.db-journal
+
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
